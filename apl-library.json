@@ -1,0 +1,18 @@
+{
+  "name": "trafilatura",
+  "version": "1.0.0",
+  "title": "مكتبة trafilatura للغة APL",
+  "description": "استخراج نصوص الصفحات. كلمات عربية للغة APL تلف حزمة trafilatura.",
+  "entry": "trafilatura_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "trafilatura"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "trafilatura"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-trafilatura"
+}
